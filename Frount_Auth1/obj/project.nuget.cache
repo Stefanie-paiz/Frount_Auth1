@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "EABOHf2XBp8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Stefanie\\OneDrive\\Desktop\\Frount_Auth1\\Frount_Auth1\\Frount_Auth1\\Frount_Auth1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Stefanie\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error al obtener los datos de vulnerabilidad del paquete: No se puede cargar el índice de servicio del origen https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\Stefanie\\OneDrive\\Desktop\\Frount_Auth1\\Frount_Auth1\\Frount_Auth1\\Frount_Auth1.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Stefanie\\OneDrive\\Desktop\\Frount_Auth1\\Frount_Auth1\\Frount_Auth1\\Frount_Auth1.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
