@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Frount_Auth1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9303a7d315ec5ad675ec9209444eca9813a3b7f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Frount_Auth1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Frount_Auth1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
